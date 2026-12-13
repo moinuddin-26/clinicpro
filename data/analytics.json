@@ -1,0 +1,590 @@
+{
+  "kpis": {
+    "totalAppointments": 2600,
+    "attended": 1723,
+    "noShows": 877,
+    "noShowRate": 33.7,
+    "attendanceRate": 66.3,
+    "avgLeadDays": 6.1,
+    "revenueCollected": 2796632,
+    "revenueLost": 742500,
+    "avgVisitValue": 1623,
+    "uniquePatients": 448,
+    "uniqueDoctors": 5,
+    "periodStart": "2025-11-01",
+    "periodEnd": "2026-10-31",
+    "generatedAt": "2026-11-18 21:01"
+  },
+  "monthly": [
+    {
+      "month": "2025-11",
+      "label": "Nov 25",
+      "appointments": 199,
+      "attended": 129,
+      "noShows": 70,
+      "noShowRate": 35.2,
+      "revenue": 210617
+    },
+    {
+      "month": "2025-12",
+      "label": "Dec 25",
+      "appointments": 224,
+      "attended": 158,
+      "noShows": 66,
+      "noShowRate": 29.5,
+      "revenue": 277432
+    },
+    {
+      "month": "2026-01",
+      "label": "Jan 26",
+      "appointments": 228,
+      "attended": 149,
+      "noShows": 79,
+      "noShowRate": 34.6,
+      "revenue": 266054
+    },
+    {
+      "month": "2026-02",
+      "label": "Feb 26",
+      "appointments": 197,
+      "attended": 124,
+      "noShows": 73,
+      "noShowRate": 37.1,
+      "revenue": 214853
+    },
+    {
+      "month": "2026-03",
+      "label": "Mar 26",
+      "appointments": 222,
+      "attended": 143,
+      "noShows": 79,
+      "noShowRate": 35.6,
+      "revenue": 226942
+    },
+    {
+      "month": "2026-04",
+      "label": "Apr 26",
+      "appointments": 206,
+      "attended": 130,
+      "noShows": 76,
+      "noShowRate": 36.9,
+      "revenue": 186030
+    },
+    {
+      "month": "2026-05",
+      "label": "May 26",
+      "appointments": 229,
+      "attended": 148,
+      "noShows": 81,
+      "noShowRate": 35.4,
+      "revenue": 224612
+    },
+    {
+      "month": "2026-06",
+      "label": "Jun 26",
+      "appointments": 227,
+      "attended": 157,
+      "noShows": 70,
+      "noShowRate": 30.8,
+      "revenue": 246839
+    },
+    {
+      "month": "2026-07",
+      "label": "Jul 26",
+      "appointments": 226,
+      "attended": 149,
+      "noShows": 77,
+      "noShowRate": 34.1,
+      "revenue": 251917
+    },
+    {
+      "month": "2026-08",
+      "label": "Aug 26",
+      "appointments": 227,
+      "attended": 164,
+      "noShows": 63,
+      "noShowRate": 27.8,
+      "revenue": 252476
+    },
+    {
+      "month": "2026-09",
+      "label": "Sep 26",
+      "appointments": 215,
+      "attended": 139,
+      "noShows": 76,
+      "noShowRate": 35.3,
+      "revenue": 236746
+    },
+    {
+      "month": "2026-10",
+      "label": "Oct 26",
+      "appointments": 200,
+      "attended": 133,
+      "noShows": 67,
+      "noShowRate": 33.5,
+      "revenue": 202114
+    }
+  ],
+  "weekday": [
+    {
+      "day": "Mon",
+      "appointments": 468,
+      "noShowRate": 38.5,
+      "revenue": 484634
+    },
+    {
+      "day": "Tue",
+      "appointments": 472,
+      "noShowRate": 28.6,
+      "revenue": 548806
+    },
+    {
+      "day": "Wed",
+      "appointments": 512,
+      "noShowRate": 34.2,
+      "revenue": 538099
+    },
+    {
+      "day": "Thu",
+      "appointments": 460,
+      "noShowRate": 32.8,
+      "revenue": 498009
+    },
+    {
+      "day": "Fri",
+      "appointments": 451,
+      "noShowRate": 33.5,
+      "revenue": 489196
+    },
+    {
+      "day": "Sat",
+      "appointments": 113,
+      "noShowRate": 37.2,
+      "revenue": 109679
+    },
+    {
+      "day": "Sun",
+      "appointments": 124,
+      "noShowRate": 34.7,
+      "revenue": 128209
+    }
+  ],
+  "hourly": [
+    {
+      "hour": 9,
+      "label": "09:00",
+      "appointments": 352,
+      "noShowRate": 34.9
+    },
+    {
+      "hour": 10,
+      "label": "10:00",
+      "appointments": 373,
+      "noShowRate": 34.9
+    },
+    {
+      "hour": 11,
+      "label": "11:00",
+      "appointments": 368,
+      "noShowRate": 29.9
+    },
+    {
+      "hour": 12,
+      "label": "12:00",
+      "appointments": 192,
+      "noShowRate": 33.3
+    },
+    {
+      "hour": 14,
+      "label": "14:00",
+      "appointments": 190,
+      "noShowRate": 38.4
+    },
+    {
+      "hour": 15,
+      "label": "15:00",
+      "appointments": 360,
+      "noShowRate": 38.3
+    },
+    {
+      "hour": 16,
+      "label": "16:00",
+      "appointments": 209,
+      "noShowRate": 33.0
+    },
+    {
+      "hour": 17,
+      "label": "17:00",
+      "appointments": 372,
+      "noShowRate": 30.1
+    },
+    {
+      "hour": 18,
+      "label": "18:00",
+      "appointments": 184,
+      "noShowRate": 31.5
+    }
+  ],
+  "doctors": [
+    {
+      "doctor": "Dr. Ananya Sharma",
+      "specialty": "General Physician",
+      "appointments": 893,
+      "noShowRate": 30.8,
+      "revenue": 842761,
+      "avgFee": 600
+    },
+    {
+      "doctor": "Dr. Rohan Mehta",
+      "specialty": "Cardiologist",
+      "appointments": 459,
+      "noShowRate": 32.9,
+      "revenue": 638677,
+      "avgFee": 1200
+    },
+    {
+      "doctor": "Dr. Priya Nair",
+      "specialty": "Dermatologist",
+      "appointments": 475,
+      "noShowRate": 33.1,
+      "revenue": 545042,
+      "avgFee": 900
+    },
+    {
+      "doctor": "Dr. Vikram Desai",
+      "specialty": "Orthopedic Surgeon",
+      "appointments": 391,
+      "noShowRate": 35.3,
+      "revenue": 444769,
+      "avgFee": 1000
+    },
+    {
+      "doctor": "Dr. Sneha Kulkarni",
+      "specialty": "Pediatrician",
+      "appointments": 382,
+      "noShowRate": 40.8,
+      "revenue": 325383,
+      "avgFee": 750
+    }
+  ],
+  "reasons": [
+    {
+      "reason": "Fever & infection",
+      "appointments": 517,
+      "noShowRate": 32.1,
+      "revenue": 587776
+    },
+    {
+      "reason": "Follow-up visit",
+      "appointments": 443,
+      "noShowRate": 37.2,
+      "revenue": 435517
+    },
+    {
+      "reason": "Routine check-up",
+      "appointments": 404,
+      "noShowRate": 31.9,
+      "revenue": 447715
+    },
+    {
+      "reason": "Body / joint pain",
+      "appointments": 289,
+      "noShowRate": 31.5,
+      "revenue": 306890
+    },
+    {
+      "reason": "Skin condition",
+      "appointments": 259,
+      "noShowRate": 36.7,
+      "revenue": 270697
+    },
+    {
+      "reason": "Blood pressure review",
+      "appointments": 219,
+      "noShowRate": 33.3,
+      "revenue": 234967
+    },
+    {
+      "reason": "Diabetes review",
+      "appointments": 146,
+      "noShowRate": 32.9,
+      "revenue": 160380
+    },
+    {
+      "reason": "Child vaccination",
+      "appointments": 126,
+      "noShowRate": 36.5,
+      "revenue": 138428
+    },
+    {
+      "reason": "Allergy",
+      "appointments": 102,
+      "noShowRate": 31.4,
+      "revenue": 109383
+    },
+    {
+      "reason": "Lab report review",
+      "appointments": 95,
+      "noShowRate": 33.7,
+      "revenue": 104879
+    }
+  ],
+  "drivers": {
+    "byLeadTime": [
+      {
+        "bucket": "Same day",
+        "noShowRate": 18.3,
+        "appointments": 448
+      },
+      {
+        "bucket": "1\u20132 days",
+        "noShowRate": 23.5,
+        "appointments": 260
+      },
+      {
+        "bucket": "3\u20137 days",
+        "noShowRate": 33.3,
+        "appointments": 922
+      },
+      {
+        "bucket": "8\u201314 days",
+        "noShowRate": 43.3,
+        "appointments": 845
+      },
+      {
+        "bucket": "15+ days",
+        "noShowRate": 48.8,
+        "appointments": 125
+      }
+    ],
+    "byReminder": [
+      {
+        "reminder": "No reminder",
+        "noShowRate": 45.2,
+        "appointments": 714
+      },
+      {
+        "reminder": "Reminder sent",
+        "noShowRate": 29.4,
+        "appointments": 1886
+      }
+    ],
+    "byPriorNoShows": [
+      {
+        "prior": "0",
+        "noShowRate": 23.2,
+        "appointments": 1300
+      },
+      {
+        "prior": "1",
+        "noShowRate": 34.1,
+        "appointments": 649
+      },
+      {
+        "prior": "2+",
+        "noShowRate": 54.4,
+        "appointments": 651
+      }
+    ]
+  },
+  "noShowModel": {
+    "accuracy": 0.688,
+    "rocAuc": 0.702,
+    "precision": 0.538,
+    "recall": 0.516,
+    "f1": 0.527,
+    "trainRows": 1950,
+    "testRows": 650,
+    "confusionMatrix": {
+      "trueNegative": 334,
+      "falsePositive": 97,
+      "falseNegative": 106,
+      "truePositive": 113
+    },
+    "features": [
+      {
+        "name": "prior_no_shows",
+        "importance": 0.216
+      },
+      {
+        "name": "lead_days",
+        "importance": 0.1971
+      },
+      {
+        "name": "distance_km",
+        "importance": 0.1201
+      },
+      {
+        "name": "age",
+        "importance": 0.112
+      },
+      {
+        "name": "hour",
+        "importance": 0.0663
+      },
+      {
+        "name": "reminder_sent",
+        "importance": 0.0598
+      },
+      {
+        "name": "weekday_num",
+        "importance": 0.0572
+      },
+      {
+        "name": "is_first_visit",
+        "importance": 0.0344
+      }
+    ]
+  },
+  "revenueModel": {
+    "mae": 12385,
+    "mape": 5.4,
+    "r2": 0.698,
+    "slopePerMonth": 760,
+    "forecast": [
+      {
+        "month": "2026-11",
+        "label": "Nov 26",
+        "revenue": 234796
+      },
+      {
+        "month": "2026-12",
+        "label": "Dec 26",
+        "revenue": 263920
+      },
+      {
+        "month": "2027-01",
+        "label": "Jan 27",
+        "revenue": 271834
+      }
+    ],
+    "nextMonthRevenue": 234796,
+    "features": [
+      "month index (trend)",
+      "annual seasonality (2 harmonics)"
+    ]
+  },
+  "revenueSeries": [
+    {
+      "month": "2025-11",
+      "label": "Nov 25",
+      "revenue": 210617,
+      "trend": 225671
+    },
+    {
+      "month": "2025-12",
+      "label": "Dec 25",
+      "revenue": 277432,
+      "trend": 254795
+    },
+    {
+      "month": "2026-01",
+      "label": "Jan 26",
+      "revenue": 266054,
+      "trend": 262709
+    },
+    {
+      "month": "2026-02",
+      "label": "Feb 26",
+      "revenue": 214853,
+      "trend": 239913
+    },
+    {
+      "month": "2026-03",
+      "label": "Mar 26",
+      "revenue": 226942,
+      "trend": 207186
+    },
+    {
+      "month": "2026-04",
+      "label": "Apr 26",
+      "revenue": 186030,
+      "trend": 195551
+    },
+    {
+      "month": "2026-05",
+      "label": "May 26",
+      "revenue": 224612,
+      "trend": 215913
+    },
+    {
+      "month": "2026-06",
+      "label": "Jun 26",
+      "revenue": 246839,
+      "trend": 248553
+    },
+    {
+      "month": "2026-07",
+      "label": "Jul 26",
+      "revenue": 251917,
+      "trend": 262879
+    },
+    {
+      "month": "2026-08",
+      "label": "Aug 26",
+      "revenue": 252476,
+      "trend": 247672
+    },
+    {
+      "month": "2026-09",
+      "label": "Sep 26",
+      "revenue": 236746,
+      "trend": 221677
+    },
+    {
+      "month": "2026-10",
+      "label": "Oct 26",
+      "revenue": 202114,
+      "trend": 214113
+    }
+  ],
+  "insights": [
+    {
+      "tone": "warn",
+      "title": "No-show rate is 33.7%",
+      "body": "About 1 in 3 booked appointments is missed, costing roughly \u20b9742,500 in consultation fees over the period."
+    },
+    {
+      "tone": "action",
+      "title": "Bookings 15+ days ahead miss 48.8% of the time",
+      "body": "Same-week bookings are far safer (same day ahead: 18.3%). Offer earlier slots to patients who book far in advance."
+    },
+    {
+      "tone": "good",
+      "title": "Reminders work",
+      "body": "Reminded patients miss 29.4% of visits vs 45.2% without a reminder. Keep reminders on for every booking."
+    },
+    {
+      "tone": "info",
+      "title": "Dr. Ananya Sharma brings the most revenue",
+      "body": "893 appointments and \u20b9842,761 collected, with a 30.8% no-show rate."
+    },
+    {
+      "tone": "info",
+      "title": "Next month projected at \u20b9234,796",
+      "body": "Last recorded month (Oct 26) collected \u20b9202,114. The trend model expects about \u20b9760 change per month."
+    }
+  ],
+  "charts": [
+    {
+      "title": "Appointments per month",
+      "file": "monthly_appointments.png"
+    },
+    {
+      "title": "Monthly collections & forecast",
+      "file": "revenue_forecast.png"
+    },
+    {
+      "title": "Load by weekday",
+      "file": "weekday_load.png"
+    },
+    {
+      "title": "Load by hour",
+      "file": "hourly_load.png"
+    },
+    {
+      "title": "No-show drivers",
+      "file": "no_show_drivers.png"
+    }
+  ]
+}
